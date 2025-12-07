@@ -1,0 +1,32 @@
+# Rust build artifacts
+target/
+debug/
+release/
+Cargo.lock
+
+# Cargo lock file (should be committed for binaries, ignored for libraries)
+# Cargo.lock
+
+# Generated files
+**/*.rs.bk
+*.pdb
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test coverage
+*.profraw
+*.profdata
+tarpaulin-report.html
+cobertura.xml
+
+# Benchmark results
+criterion/
